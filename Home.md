@@ -39,9 +39,11 @@
 
 <br>
 
-### **What Is This?** - It Allows you to search and check if a word is there in a sentence or not. It also shows has a option to show how many times it is repeated. (see features below).
+## **What Is This?**
+It Allows you to search and check if a word is there in a sentence or not. It also shows has a option to show how many times it is repeated.
 
-### **How to Download:** Click [Here] then on the latest release, under the latest version click to download "Findely.exe". (The name might have the release number in it.)
+## **How to Download:**
+Click [Here] then on the latest release, under the latest version click to download "Findely.exe". (The name might have the release number in it.)
 
 <!----------------------------------------------------------------------------->
 
