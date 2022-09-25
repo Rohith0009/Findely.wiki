@@ -7,3 +7,9 @@ If you are not sure how to install Findely manually, it is probably best to inst
 
 ### Linux / MacOS
 As Of Now We Don't Support Linux Or MacOS
+
+<!----------------------------------------------------------------------------->
+
+[Releases]: https://github.com/rohith0009/findely/releases
+
+[Wiki]: https://github.com/rohith009/findely/wiki
