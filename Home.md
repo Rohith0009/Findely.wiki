@@ -41,10 +41,10 @@
 
 ### **What Is This?** - It Allows you to search and check if a word is there in a sentence or not. It also shows has a option to show how many times it is repeated. (see features below).
 
-### **How to Download:** Click the "[Releases]" link on the right, then on the latest release, under the latest version click to download "Findely.exe". (The name might have the release number in it.)
+### **How to Download:** Click [Here] then on the latest release, under the latest version click to download "Findely.exe". (The name might have the release number in it.)
 
 <!----------------------------------------------------------------------------->
 
-[Releases]: https://github.com/rohith0009/findely/releases
+[Here]: https://github.com/rohith0009/findely/releases
 
 [Wiki]: https://github.com/rohith009/findely/wiki
